@@ -1,5 +1,5 @@
 {
-  "asof": "2026-12-01",
+  "asof": "2026-12-03",
   "params": {
     "DSeed": 250,
     "WSeed": 100,
@@ -15,31 +15,6 @@
     "MinAvgVol": 1000,
     "MaxZonePct": 3
   },
-  "generated": "2026-12-01T22:28:45+08:00",
-  "stocks": [
-    {
-      "code": "6199",
-      "name": "天品",
-      "market": "OTC",
-      "avg_vol": 10241,
-      "base_pct": 1.75,
-      "prior_gain": 15.38,
-      "anchor_ago": 44,
-      "anchor_date": "2026-09-23",
-      "ema_d9": 172.0556,
-      "ema_d21": 166.9624,
-      "ema_d50": 151.0567,
-      "ema_w9": 155.1002,
-      "ema_w21": 134.8686,
-      "ema_w9_prev": 150.6253,
-      "past_amount": 58424935500.0,
-      "past_volume": 371657.0,
-      "avwap0": 157.2012,
-      "zone_lo": 157.2012,
-      "zone_hi": 172.0556,
-      "zone_width_pct": 9.45,
-      "last_close": 174.0,
-      "zone_ok": false
-    }
-  ]
+  "generated": "2026-12-03T04:15:30+08:00",
+  "stocks": []
 }
