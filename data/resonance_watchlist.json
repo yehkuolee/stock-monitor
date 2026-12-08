@@ -1,5 +1,5 @@
 {
-  "asof": "2026-12-07",
+  "asof": "2026-12-08",
   "params": {
     "DSeed": 250,
     "WSeed": 100,
@@ -15,31 +15,6 @@
     "MinAvgVol": 1000,
     "MaxZonePct": 3
   },
-  "generated": "2026-12-07T14:25:00+08:00",
-  "stocks": [
-    {
-      "code": "1476",
-      "name": "儒鴻",
-      "market": "TSE",
-      "avg_vol": 2957,
-      "base_pct": 8.68,
-      "prior_gain": 15.13,
-      "anchor_ago": 16,
-      "anchor_date": "2026-11-13",
-      "ema_d9": 376.4697,
-      "ema_d21": 366.584,
-      "ema_d50": 346.5807,
-      "ema_w9": 351.0077,
-      "ema_w21": 338.6578,
-      "ema_w9_prev": 344.8846,
-      "past_amount": 17646676500.0,
-      "past_volume": 46512.0,
-      "avwap0": 379.4005,
-      "zone_lo": 366.584,
-      "zone_hi": 379.4005,
-      "zone_width_pct": 3.5,
-      "last_close": 375.5,
-      "zone_ok": false
-    }
-  ]
+  "generated": "2026-12-08T17:56:53+08:00",
+  "stocks": []
 }
