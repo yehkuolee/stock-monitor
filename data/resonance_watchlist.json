@@ -1,5 +1,5 @@
 {
-  "asof": "2026-12-10",
+  "asof": "2026-12-11",
   "params": {
     "DSeed": 250,
     "WSeed": 100,
@@ -15,31 +15,6 @@
     "MinAvgVol": 1000,
     "MaxZonePct": 3
   },
-  "generated": "2026-12-10T21:09:41+08:00",
-  "stocks": [
-    {
-      "code": "8415",
-      "name": "大國鋼",
-      "market": "OTC",
-      "avg_vol": 4713,
-      "base_pct": 9.03,
-      "prior_gain": 36.35,
-      "anchor_ago": 6,
-      "anchor_date": "2026-12-02",
-      "ema_d9": 47.8382,
-      "ema_d21": 44.4833,
-      "ema_d50": 40.9457,
-      "ema_w9": 40.5646,
-      "ema_w21": 38.1693,
-      "ema_w9_prev": 38.1308,
-      "past_amount": 1629816250.0,
-      "past_volume": 33367.0,
-      "avwap0": 48.8452,
-      "zone_lo": 44.4833,
-      "zone_hi": 48.8452,
-      "zone_width_pct": 9.81,
-      "last_close": 50.29999923706055,
-      "zone_ok": false
-    }
-  ]
+  "generated": "2026-12-11T21:49:52+08:00",
+  "stocks": []
 }
