@@ -1,5 +1,5 @@
 {
-  "asof": "2026-12-21",
+  "asof": "2026-12-22",
   "params": {
     "DSeed": 250,
     "WSeed": 100,
@@ -15,6 +15,31 @@
     "MinAvgVol": 1000,
     "MaxZonePct": 3
   },
-  "generated": "2026-12-21T12:06:16+08:00",
-  "stocks": []
+  "generated": "2026-12-22T13:41:09+08:00",
+  "stocks": [
+    {
+      "code": "2254",
+      "name": "巨鎧精密-創",
+      "market": "TSE",
+      "avg_vol": 2774,
+      "base_pct": 6.69,
+      "prior_gain": 16.44,
+      "anchor_ago": 52,
+      "anchor_date": "2026-10-06",
+      "ema_d9": 128.291,
+      "ema_d21": 121.4958,
+      "ema_d50": 110.066,
+      "ema_w9": 112.8468,
+      "ema_w21": 96.9877,
+      "ema_w9_prev": 107.9335,
+      "past_amount": 17798190700.0,
+      "past_volume": 164810.0,
+      "avwap0": 107.9922,
+      "zone_lo": 107.9922,
+      "zone_hi": 128.291,
+      "zone_width_pct": 18.8,
+      "last_close": 135.5,
+      "zone_ok": false
+    }
+  ]
 }
